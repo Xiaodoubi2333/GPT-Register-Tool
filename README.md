@@ -34,33 +34,7 @@
 
 ## 赞助商
 
-### PepeIP 佩佩代理
 
-<a href="https://app.pepeip.com/login?ref=YR6T"><img width="1024" height="120" alt="PepeIP 佩佩代理" src="./docs/sponsors/pepeip.jpg" /></a>
-
-[PepeIP 佩佩代理](https://app.pepeip.com/login?ref=YR6T) 独享静态 IP 资源，专注住宅 IP 代理服务，满足账号管理、网页自动化、数据采集等多种需求，可定制 IP，企业直采优惠多多！
-
-### 2chat.cc
-
-<a href="https://2chat.cc/register?aff=4GAFVGKUWLAK"><img width="1024" height="120" alt="2chat.cc" src="./docs/sponsors/2chat.png" /></a>
-
-[2chat.cc](https://2chat.cc/register?aff=4GAFVGKUWLAK) 一个接口，连接主流 AI 模型。统一 API 接入，灵活 Token 中转，简单高效，不降智，GPT 0.07x。[立即了解 2chat.cc](https://2chat.cc/register?aff=4GAFVGKUWLAK)
-
-### IPOasis
-
-<img width="1024" height="120" alt="IPOasis 全球代理" src="./docs/sponsors/ipoasis.png" />
-
-[IPOasis](https://www.ipoasis.com/?utm_source=github&utm_medium=sponsor&utm_campaign=github_sponsor&utm_content=GPT-Register-Tool) 覆盖全球 195+ 个国家和地区，拥有 8000 万+ IP 资源，提供动态住宅、静态住宅、移动及数据中心代理。<br>
-支持灵活的地区定位与购买规格选择，提供稳定可靠的代理连接，满足账号管理、网页自动化和数据采集等多种需求。[立即免费试用 IPOasis](https://www.ipoasis.com/?utm_source=github&utm_medium=sponsor&utm_campaign=github_sponsor&utm_content=GPT-Register-Tool)，解锁灵活可靠的全球代理资源。
-
-### Oxylabs
-
-<a href="https://oxylabs.go2cloud.org/aff_c?offer_id=7&aff_id=2970"><img width="1024" height="120" alt="Oxylabs" src="./docs/sponsors/oxylabs.png" /></a>
-
-- [Oxylabs 全球版](https://oxylabs.go2cloud.org/aff_c?offer_id=7&aff_id=2970)：100M+ 住宅 IP、2M+ 数据中心 IP 与 4G 移动代理，覆盖 195+ 国家/地区，支持国家与城市级定向，适合账号注册、跨境业务与数据采集。
-- [Oxylabs China 版](https://oxylabs.go2cloud.org/aff_c?offer_id=17&aff_id=2970)：面向中国市场的住宅 / 数据中心 / 移动代理，搭配中文控制台，本地化接入更省心。
-
-[![Buy me AI tokens](https://buymeatokens.com/api/badge/2951461586)](https://buymeatokens.com/2951461586?ref=badge)
 
 ## 界面概览
 
